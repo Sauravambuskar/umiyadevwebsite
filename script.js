@@ -3,6 +3,34 @@ const header = document.querySelector(".site-header");
 const menuButton = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+const contactEmail = "shriumiyamatajipathikashram@gmail.com";
+const whatsappNumber = "912749262169";
+
+document.querySelectorAll(".site-footer .footer-grid > div:last-child").forEach((column) => {
+  if (column.querySelector(".footer-email")) return;
+  const emailLink = document.createElement("a");
+  emailLink.className = "footer-email";
+  emailLink.href = `mailto:${contactEmail}`;
+  emailLink.textContent = contactEmail;
+  const timing = column.querySelector("p");
+  column.insertBefore(emailLink, timing || null);
+});
+
+const contactList = document.querySelector(".contact-list");
+if (contactList && !contactList.querySelector("[href^='mailto:']")) {
+  const emailRow = document.createElement("div");
+  emailRow.innerHTML = `<small>EMAIL</small><a href="mailto:${contactEmail}">${contactEmail}</a>`;
+  contactList.insertBefore(emailRow, contactList.children[1] || null);
+}
+
+const whatsappLink = document.createElement("a");
+whatsappLink.className = "whatsapp-button";
+whatsappLink.href = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent("Namaste, I would like to enquire about a room at Shri Umiya Mataji Pathikashram, Ambaji.")}`;
+whatsappLink.target = "_blank";
+whatsappLink.rel = "noopener";
+whatsappLink.setAttribute("aria-label", "Enquire on WhatsApp");
+whatsappLink.innerHTML = '<b aria-hidden="true">WA</b><span>WhatsApp</span>';
+document.body.appendChild(whatsappLink);
 
 document.querySelectorAll("[data-current-year]").forEach((node) => {
   node.textContent = new Date().getFullYear();

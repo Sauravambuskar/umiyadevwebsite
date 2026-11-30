@@ -70,6 +70,12 @@ button { color: inherit; }
 .underlined-link { display: inline-block; padding-bottom: 4px; border-bottom: 1px solid var(--maroon); color: var(--maroon); font-size: 13px; font-weight: 700; }
 .as-button { border-width: 0 0 1px; background: none; cursor: pointer; padding-inline: 0; }
 
+.whatsapp-button { position: fixed; z-index: 75; right: 22px; bottom: 22px; min-height: 52px; display: inline-flex; align-items: center; gap: 10px; border: 1px solid rgba(255,255,255,.24); border-radius: 999px; padding: 8px 17px 8px 9px; background: #1f7a50; color: white; box-shadow: 0 14px 36px rgba(16,70,44,.28); font-size: 12px; font-weight: 700; transition: transform .2s ease, background-color .2s ease; }
+.whatsapp-button:hover { transform: translateY(-2px); background: #176440; }
+.whatsapp-button:active { transform: translateY(0); }
+.whatsapp-button b { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; background: rgba(255,255,255,.16); font-size: 10px; letter-spacing: .02em; }
+.footer-email { max-width: 230px; margin: 7px 0 12px; overflow-wrap: anywhere; color: #d9c6b7 !important; font-size: 11px !important; }
+
 .eyebrow { margin: 0 0 17px; color: var(--gold-light); font-size: 12px; font-weight: 700; letter-spacing: .05em; }
 .eyebrow.dark { color: var(--maroon); }
 h1, h2, h3 { text-wrap: balance; }
@@ -355,6 +361,8 @@ h1, h2, h3 { text-wrap: balance; }
   .tips-list div:nth-child(odd) { border-right: 0; }
   .contact-form-wrap { padding: 32px 20px; }
   .map-frame { height: 380px; }
+  .whatsapp-button { right: 13px; bottom: 13px; min-width: 52px; min-height: 52px; justify-content: center; padding: 8px; }
+  .whatsapp-button span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
 }
 
 @media (prefers-reduced-motion: reduce) {
