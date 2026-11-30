@@ -1,0 +1,12 @@
+# Local planning notes
+plan md
+
+# Legacy assets not used by the current website
+assets/favicon.svg
+assets/images/ambaji-temple.webp
+assets/images/pathikashram-exterior.jpg
+assets/images/room-*.jpg
+assets/images/umiya-temple.jpg
+
+# Excluded source photo containing property access details
+assets/images/google-profile/profile-18.jpg
