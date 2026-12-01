@@ -4,7 +4,7 @@ const menuButton = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 const contactEmail = "shriumiyamatajipathikashram@gmail.com";
-const whatsappNumber = "912749262169";
+const whatsappNumber = "919282452502";
 
 document.querySelectorAll(".site-footer .footer-grid > div:last-child").forEach((column) => {
   if (column.querySelector(".footer-email")) return;
@@ -144,7 +144,7 @@ if (bookingForm) {
       checkout.focus();
       return;
     }
-    status.innerHTML = 'Thank you. Please call reception at <a href="tel:+912749262169">+91 2749 262 169</a> to confirm this enquiry and the current room contribution.';
+    status.innerHTML = 'Thank you. Please call reception at <a href="tel:+919282452502">+91 92824 52502</a> to confirm this enquiry and the current room contribution.';
   });
 }
 
@@ -183,5 +183,5 @@ const contactForm = document.querySelector("[data-contact-form]");
 contactForm?.addEventListener("submit", (event) => {
   event.preventDefault();
   const status = contactForm.querySelector(".form-status");
-  status.innerHTML = 'This preview does not send messages yet. For a confirmed response, please call <a href="tel:+912749262169">+91 2749 262 169</a>.';
+  status.innerHTML = 'This preview does not send messages yet. For a confirmed response, please call <a href="tel:+919282452502">+91 92824 52502</a>.';
 });
