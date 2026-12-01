@@ -365,6 +365,16 @@ h1, h2, h3 { text-wrap: balance; }
   .whatsapp-button span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
 }
 
+.faq-section { background: white; }
+.faq-list { max-width: 820px; margin: 40px auto 0; }
+.faq-list details { border-bottom: 1px solid var(--line); }
+.faq-list summary { display: flex; align-items: center; gap: 14px; padding: 22px 0; cursor: pointer; list-style: none; font-size: 15px; }
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::before { content: "+"; flex-shrink: 0; width: 32px; height: 32px; display: grid; place-items: center; border: 1px solid var(--line); background: var(--paper); color: var(--maroon); font-family: var(--display); font-size: 18px; font-weight: 500; transition: background .2s ease; }
+.faq-list details[open] summary::before { content: "−"; background: var(--maroon); color: white; border-color: var(--maroon); }
+.faq-list details p { margin: 0 0 22px 46px; color: var(--muted); font-size: 14px; line-height: 1.8; }
+.faq-list details p a { color: var(--maroon); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
